@@ -1,0 +1,45 @@
+const testimonialCarousel = document.querySelector('#testimonialCarousel');
+  if (testimonialCarousel) {
+    const carousel = new bootstrap.Carousel(testimonialCarousel, {
+      interval: 5000,
+      ride: 'carousel'
+    });
+  }
+
+  const subscribeForm = document.getElementById("subscribeForm");
+  const emailInput = document.getElementById("newsletterEmail");
+  const toastElement = new bootstrap.Toast(document.getElementById("toastSuccess"));
+
+  subscribeForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+    
+    const email = emailInput.value.trim();
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (!emailPattern.test(email)) {
+      alert("Please enter a valid email address.");
+      return;
+    }
+
+    toastElement.show();
+    subscribeForm.reset();
+  });
+
+  document.querySelectorAll('form').forEach(form => {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      this.reset();
+
+      const successAlert = this.querySelector('.alert-success');
+      if (successAlert) {
+        successAlert.classList.remove('d-none');
+
+        setTimeout(() => {
+          successAlert.classList.add('d-none');
+          const modal = bootstrap.Modal.getInstance(this.closest('.modal'));
+          modal.hide();
+        }, 2000);
+      }
+    });
+  });

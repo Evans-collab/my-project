@@ -1,0 +1,164 @@
+.navbar-custom {
+      padding: 0.3rem 0.5rem;
+      background-color: #fff;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    }
+    .nav-link {
+      color: #000 !important;
+      margin: 0 1rem;
+      font-weight: 500;
+    }
+    .btn-login {
+      margin-right: 1rem;
+    }
+    .btn-get-started {
+      background-color: #00c9f7;
+      color: white;
+      font-weight: 500;
+    }
+    .btn-get-started:hover {
+      background-color: #00a0c7;
+      color: black;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #0a0a0a;
+    }
+    .hero-section {
+      background-color: #0a0a0a;
+      color: white;
+      display: flex;
+      flex-wrap: wrap;
+      padding: 4rem 2rem 2rem;
+      background-image: url('./images/trade3.jpg');
+      background-position: right center;
+      background-repeat: no-repeat;
+      background-size: contain;
+      margin-top: 70px;
+      margin-bottom: 30px;
+    }
+    .hero-text h1 {
+      font-size: 3rem;
+      font-weight: bold;
+      line-height: 1.2;
+    }
+    .hero-text h1 span {
+      color: #00c9f7;
+    }
+    .hero-buttons .btn {
+      margin-right: 1rem;
+    }
+    .features {
+      background-color: #fff;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+    .features .stat {
+      font-size: 1.25rem;
+      color: #333;
+    }
+    .features .number {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #00c9f7;
+    }
+    .icon-row {
+      margin-top: 1rem;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+    .icon-row i {
+      margin-right: 0.5rem;
+    }
+    @keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.fade-in {
+  opacity: 0;
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+.fade-in.delay-1 { animation-delay: 0.3s; }
+.fade-in.delay-2 { animation-delay: 0.6s; }
+.fade-in.delay-3 { animation-delay: 0.9s; }
+.fade-in.delay-4 { animation-delay: 1.2s; }
+
+.feature-box {
+  border: 1px solid #cce4f6;
+  border-radius: 12px;
+  background-color: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.feature-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.06);
+}
+.icon-feature {
+  font-size: 2rem;
+  color: #0dcaf0;
+}
+.icon-feature {
+  border: 1px solid #00c853;
+  border-radius: 8px;
+  padding: 5px;
+  display: inline-block;
+  font-size: 1.5rem;
+}
+.security-section {
+  background-color: #00aecd;
+}
+.icon-secure {
+  color: white;
+  background-color: #08202b;
+  padding: 5px;
+  border-radius: 8px;
+}
+.custom-shield{
+  width: 480px;
+  max-width: 100%;
+  height: auto;
+}
+.testimonial-card {
+  border: 1px solid #eee;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.04);
+  transition: transform 0.3s;
+}
+.testimonial-card:hover {
+  transform: translateY(-5px);
+}
+.text-emphasis {
+  color: #00bcd4;
+}
+.text-emphasis:hover {
+  color: #0097a7;
+}
+.asked{
+  padding-top: 50px;
+}
+.bg-light-blue {
+  background: linear-gradient(135deg, #e0f7fa, #e0f2ff);
+}
+.footer a{
+  position: relative;
+}
+.footer a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 0%;
+  height: 2px;
+  background-color: #0d6efd;
+  transition: width 0.3s ease;
+}
+.footer a:hover::after {
+  width: 100%;
+}

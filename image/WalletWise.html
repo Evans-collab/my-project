@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<!-- saved from url=(0037)https://wallet-wise-roan.vercel.app/# -->
+<html lang="en" class="hydrated"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <style data-styles="">ion-icon{visibility:hidden}.hydrated{visibility:inherit}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WalletWise</title>
+  <link href="./WalletWise_files/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./WalletWise_files/style.css">
+  <link rel="shortcut icon" href="https://wallet-wise-roan.vercel.app/images/trade4.jpg" type="image/x-icon">
+  <link href="./WalletWise_files/aos.css" rel="stylesheet">
+</head>
+<body data-aos-easing="ease" data-aos-duration="400" data-aos-delay="0">
+
+  
+  <nav class="navbar navbar-expand-lg navbar-light bg-white px-3 fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" href="https://wallet-wise-roan.vercel.app/#"> 
+      <i class="bi bi-currency-bitcoin text-info bounce-icon glow-icon me-1"></i> WalletWise
+    </a>
+
+    <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <i class="bi bi-list text-primary fs-1"></i>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+
+        <div class="ms-lg-3 mt-2 mt-lg-0">
+            <ul class="navbar-nav">
+  <li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle" href="https://wallet-wise-roan.vercel.app/#" id="languageDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">🌐 Language
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="languageDropdown">
+      <li><a class="dropdown-item" data-lang="EN" href="https://wallet-wise-roan.vercel.app/#">English</a></li>
+      <li><a class="dropdown-item" data-lang="ES" href="https://wallet-wise-roan.vercel.app/#">Español</a></li>
+      <li><a class="dropdown-item" data-lang="FR" href="https://wallet-wise-roan.vercel.app/#">Français</a></li>
+      <li><a class="dropdown-item" data-lang="DU" href="https://wallet-wise-roan.vercel.app/#">Deutsch</a></li>
+      <li><a class="dropdown-item" data-lang="CH" href="https://wallet-wise-roan.vercel.app/#">中文</a></li>
+    </ul>
+  </li>
+</ul>
+        </div>
+        
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="https://wallet-wise-roan.vercel.app/#">Features</a></li>
+        <li class="nav-item"><a class="nav-link" href="https://wallet-wise-roan.vercel.app/#">Testimonials</a></li>
+        <li class="nav-item"><a class="nav-link" href="https://wallet-wise-roan.vercel.app/#">FAQ</a></li>
+      </ul>
+      
+       <div class="d-flex">
+        <button class="btn btn-outline-dark btn-login me-2" data-bs-toggle="modal" data-bs-target="#loginModal">Log In</button>
+        <button class="btn btn-get-started" data-bs-toggle="modal" data-bs-target="#registerModal">Get Started</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+  
+  <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <form class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="loginModalLabel">Log In</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <div class="mb-3">
+            <label for="loginEmail" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="loginEmail" required="">
+          </div>
+          <div class="mb-3">
+            <label for="loginPassword" class="form-label">Password</label>
+            <input type="password" class="form-control" id="loginPassword" required="">
+          </div>
+        </div>
+        <div class="modal-footer">
+            <div class="alert alert-success d-none w-100 text-center" role="alert">
+                Logged in successfully!
+            </div>
+          <button type="submit" class="btn btn-primary w-100">Log In</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  
+  <div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <form class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="registerModalLabel">Create an Account</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <div class="mb-3">
+            <label for="regName" class="form-label">Full Name</label>
+            <input type="text" class="form-control" id="regName" required="">
+          </div>
+          <div class="mb-3">
+            <label for="regEmail" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="regEmail" required="">
+          </div>
+          <div class="mb-3">
+            <label for="regPassword" class="form-label">Password</label>
+            <input type="password" class="form-control" id="regPassword" required="">
+          </div>
+        </div>
+        
+        <div class="modal-footer">
+            <div class="alert alert-success d-none w-100 text-center" role="alert">
+                Account created successfully!
+            </div>
+          <button type="submit" class="btn btn-success w-100">Register</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <section class="hero-section d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 hero-text">
+          <h1 class="fade-in delay-1">
+            Securely Manage<br>Your <span class="text-accent">Digital</span><br>Assets          
+          </h1>
+          <p class="my-4 fade-in delay-2">
+            Secure and manage your cryptocurrencies across multiple blockchains with WalletWise.
+          </p>
+           <div class="fade-in delay-3">
+             <a href="https://wallet-wise-roan.vercel.app/#" class="btn btn-info text-white me-2">Get Started</a>
+             <a href="https://wallet-wise-roan.vercel.app/#" class="btn btn-outline-light">View Demo</a>
+           </div>
+           <div class="hero-icons mt-3 fade-in delay-4">
+             <span><i class="bi bi-shield-lock-fill"></i>256-bit Encryption</span> &nbsp;&nbsp;
+             <span><i class="bi bi-fingerprint"></i>Biometric Security</span> &nbsp;&nbsp;
+             <span><i class="bi bi-headset"></i>24/7 Support</span>
+           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+  <div class="container">
+    <div class="row text-center">
+      <div class="col-6 col-md-3 mb-4 fade-in delay-1">
+        <i class="bi bi-people-fill display-6 text-info mb-2"></i>
+        <div class="number">2M+</div>
+        <div class="stat">Active Users</div>
+      </div>
+      <div class="col-6 col-md-3 mb-4 fade-in delay-2">
+        <i class="bi bi-cash-coin display-6 text-info mb-2"></i>
+        <div class="number">$10B+</div>
+        <div class="stat">Assets Managed</div>
+      </div>
+      <div class="col-6 col-md-3 mb-4 fade-in delay-3">
+        <i class="bi bi-currency-bitcoin display-6 text-info mb-2"></i>
+        <div class="number">150+</div>
+        <div class="stat">Cryptocurrencies</div>
+      </div>
+      <div class="col-6 col-md-3 mb-4 fade-in delay-4">
+        <i class="bi bi-clock-history display-6 text-info mb-2"></i>
+        <div class="number">99.99%</div>
+        <div class="stat">Uptime</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold fade-in delay-1">Powerful Features for Your Crypto Journey</h2>
+      <p class="text-muted">Everything you need to manage, trade, and secure your digital assets in one intuitive platform.</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="feature-box p-4 text-start h-100 aos-init" data-aos="fade-up" data-aos-delay="100">
+          <i class="bi bi-currency-exchange icon-feature"></i>
+          <h5 class="fw-semibold mt-3">Multi-Currency Support</h5>
+          <p class="text-muted">Manage over 150 cryptocurrencies in one secure wallet. Buy, sell, and exchange with ease.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-box p-4 text-start h-100 aos-init" data-aos="fade-up" data-aos-delay="100">
+          <i class="bi bi-shield-lock icon-feature"></i>
+          <h5 class="fw-semibold mt-3">Enhanced Security</h5>
+          <p class="text-muted">Military-grade encryption, biometric authentication, and two-factor verification keep your assets safe.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-box p-4 text-start h-100 aos-init" data-aos="fade-up" data-aos-delay="100">
+          <i class="bi bi-bell icon-feature"></i>
+          <h5 class="fw-semibold mt-3">Real-Time Notifications</h5>
+          <p class="text-muted">Stay informed with instant alerts for transactions, price movements, and security events.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-box p-4 text-start h-100 aos-init" data-aos="fade-up" data-aos-delay="100">
+          <i class="bi bi-cloud-arrow-down icon-feature"></i>
+          <h5 class="fw-semibold mt-3">Backup &amp; Recovery</h5>
+          <p class="text-muted">Secure cloud backup and easy recovery options ensure you never lose access to your funds.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-box p-4 text-start h-100 aos-init" data-aos="fade-up" data-aos-delay="100">
+          <i class="bi bi-graph-up-arrow icon-feature"></i>
+          <h5 class="fw-semibold mt-3">Smart Trading</h5>
+          <p class="text-muted">Advanced trading tools with real-time market data and AI-powered insights for better decisions.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-box p-4 text-start h-100 aos-init" data-aos="fade-up" data-aos-delay="100">
+          <i class="bi bi-headset icon-feature"></i>
+          <h5 class="fw-semibold mt-3">24/7 Support</h5>
+          <p class="text-muted">Get help anytime with our dedicated support team and comprehensive knowledge base.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="security-section py-5 text-white">
+  <div class="container mt-5 mb-3">
+
+    <div class="row align-items-center">
+      <div class="col-md-6 mb-4 mb-md-0">
+        <img src="./WalletWise_files/🛡.jpg" alt="Security Shield" class="img-fluid h-20 rounded-4 shadow custom-shield">
+      </div>
+
+      <div class="col-md-6">
+        <h2 class="fw-bold mb-3">Bank-Grade Security for Your Peace of Mind</h2>
+        <p class="mb-4">We’ve implemented multiple layers of protection to ensure your digital assets remain secure at all times.</p>
+
+        <ul class="list-unstyled">
+          <li class="mb-3 d-flex align-items-start">
+            <i class="bi bi-fingerprint fs-4 me-3 icon-secure"></i>
+            <div>
+              <strong>Biometric Authentication</strong>
+              <p class="mb-0 small">Secure access with fingerprint and facial recognition.</p>
+            </div>
+          </li>
+          <li class="mb-3 d-flex align-items-start">
+            <i class="bi bi-shield-lock fs-4 me-3 icon-secure"></i>
+            <div>
+              <strong>Multi-Factor Authentication</strong>
+              <p class="mb-0 small">Add extra layers of verification for critical operations.</p>
+            </div>
+          </li>
+          <li class="mb-3 d-flex align-items-start">
+            <i class="bi bi-hdd-fill fs-4 me-3 icon-secure"></i>
+            <div>
+              <strong>Cold Storage</strong>
+              <p class="mb-0 small">Majority of assets stored in offline, hack-proof environments.</p>
+            </div>
+          </li>
+          <li class="mb-4 d-flex align-items-start">
+            <i class="bi bi-shield-exclamation fs-4 me-3 icon-secure"></i>
+            <div>
+              <strong>Fraud Detection</strong>
+              <p class="mb-0 small">AI-powered system to identify and prevent suspicious activities.</p>
+            </div>
+          </li>
+        </ul>
+
+        <a href="https://wallet-wise-roan.vercel.app/#" class="btn btn-outline-light">Learn About Security</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="py-5 bg-white">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Trusted by Crypto Enthusiasts Worldwide</h2>
+      <p class="text-muted">See what our users have to say about their experience with our wallet.</p>
+    </div>
+
+    <div class="row d-none d-md-flex">
+      <div class="col-md-4 d-flex">
+        <div class="card testimonial-card p-4">
+          <p>WalletWise has completely changed how I manage my digital assets. The security features are impressive and the interface is intuitive.</p>
+          <div class="d-flex align-items-center mt-4">
+            <img src="./WalletWise_files/40" class="rounded-circle me-3" width="40" height="40">
+            <div>
+              <strong>James Wilson</strong><br>
+              <small class="text-muted">Crypto Investor</small>
+              <div class="text-warning">★★★★★</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 d-flex">
+        <div class="card testimonial-card p-4">
+          <p>As someone new to crypto, WalletWise made it easy to get started. The tutorials and support team are incredibly helpful.</p>
+          <div class="d-flex align-items-center mt-4">
+            <img src="./WalletWise_files/40(1)" class="rounded-circle me-3" width="40" height="40">
+            <div>
+              <strong>Sarah Johnson</strong><br>
+              <small class="text-muted">Retail Investor</small>
+              <div class="text-warning">★★★★★</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 d-flex">
+        <div class="card testimonial-card p-4">
+          <p>I’ve tried several wallets and WalletWise is the best. Cross-platform sync and low fees are a huge win for me.</p>
+          <div class="d-flex align-items-center mt-4">
+            <img src="./WalletWise_files/40(2)" class="rounded-circle me-3" width="40" height="40">
+            <div>
+              <strong>Michael Chen</strong><br>
+              <small class="text-muted">DeFi Developer</small>
+              <div class="text-warning">★★★★★</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div id="testimonialCarousel" class="carousel slide d-md-none" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <div class="carousel-item active">
+          <div class="card testimonial-card p-4 h-100">
+            <p>WalletWise has completely changed how I manage my digital assets. The security features are impressive and the interface is intuitive.</p>
+            <div class="d-flex align-items-center mt-4">
+              <img src="./WalletWise_files/40" class="rounded-circle me-3" width="40" height="40">
+              <div>
+                <strong>James Wilson</strong><br>
+                <small class="text-muted">Crypto Investor</small>
+                <div class="text-warning">★★★★★</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="card testimonial-card p-4 h-100">
+            <p>As someone new to crypto, WalletWise made it easy to get started. The tutorials and support team are incredibly helpful.</p>
+            <div class="d-flex align-items-center mt-4">
+              <img src="./WalletWise_files/40(1)" class="rounded-circle me-3" width="40" height="40">
+              <div>
+                <strong>Sarah Johnson</strong><br>
+                <small class="text-muted">Retail Investor</small>
+                <div class="text-warning">★★★★★</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="card testimonial-card p-4 h-100">
+            <p>I’ve tried several wallets and WalletWise is the best. Cross-platform sync and low fees are a huge win for me.</p>
+            <div class="d-flex align-items-center mt-4">
+              <img src="./WalletWise_files/40(2)" class="rounded-circle me-3" width="40" height="40">
+              <div>
+                <strong>Michael Chen</strong><br>
+                <small class="text-muted">DeFi Developer</small>
+                <div class="text-warning">★★★★★</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon bg-dark rounded-circle" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon bg-dark rounded-circle" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold asked">Frequently Asked Questions</h2>
+      <p class="text-muted">Find answers to common questions about WalletWise.</p>
+    </div>
+
+    <div class="row">
+      <div class="col-md-6 mb-4">
+        <h6 class="fw-bold">Is WalletWise secure?</h6>
+        <p class="text-muted">
+          Absolutely. WalletWise employs state-of-the-art security measures, including multi-factor authentication, end-to-end encryption, and regular security audits to ensure your assets are always protected.
+        </p>
+      </div>
+      <div class="col-md-6 mb-4">
+        <h6 class="fw-bold">Is WalletWise easy to use for beginners?</h6>
+        <p class="text-muted">
+          Yes! We've designed WalletWise with a user-friendly interface that’s intuitive and easy to navigate. Our support team is also available to help you get started.
+        </p>
+      </div>
+
+      <div class="col-md-6 mb-4">
+        <h6 class="fw-bold">What are the fees for using WalletWise?</h6>
+        <p class="text-muted">
+          WalletWise aims to provide competitive and transparent fees. Basic wallet functions like holding and receiving crypto are generally free. Transaction fees are determined by the blockchain networks.
+        </p>
+      </div>
+      <div class="col-md-6 mb-4">
+        <h6 class="fw-bold">Is there a mobile app available?</h6>
+        <p class="text-muted">
+          Yes, our mobile app is available for both iOS and Android devices, giving you access to your finances on the go.
+        </p>
+      </div>
+
+      <div class="col-md-6 mb-4">
+        <h6 class="fw-bold">Can I import an existing wallet to WalletWise?</h6>
+        <p class="text-muted">
+          Yes, WalletWise allows you to easily import wallets using your seed phrase or private keys. We provide secure and straightforward steps to migrate your assets.
+        </p>
+      </div>
+      <div class="col-md-6 mb-4">
+        <h6 class="fw-bold">What kind of support do you offer?</h6>
+        <p class="text-muted">
+          We offer email support for all users, with Premium and Business plans receiving priority assistance and access to live chat.
+        </p>
+      </div>
+    </div>
+
+    <div class="text-center mt-4">
+      <p class="text-muted mb-2">Still have questions? We’re here to help.</p>
+      <a href="https://wallet-wise-roan.vercel.app/#" class="fw-semibold text-decoration-none text-emphasis">
+        Contact our support team <i class="bi bi-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="py-5 text-white" style="background-color: #00a9c8;">
+  <div class="container text-center">
+
+    <h2 class="fw-bold mb-3">Ready to Take Control of Your Crypto?</h2>
+    <p class="mb-4">
+      Join thousands of users who trust WalletWise for secure and easy crypto management.<br>
+      Sign up today and experience the future of digital finance.
+    </p>
+
+    <div class="d-flex justify-content-center gap-3 mb-3 flex-wrap">
+      <a href="https://wallet-wise-roan.vercel.app/#" class="btn btn-dark px-4 py-2">
+        <i class="bi bi-apple me-2"></i> Download on the Apple Store
+      </a>
+      <a href="https://wallet-wise-roan.vercel.app/#" class="btn btn-dark px-4 py-2">
+        <i class="bi bi-google-play me-2"></i> Download it from Playstore
+      </a>
+    </div>
+
+    <div class="d-flex justify-content-center gap-4 text-white-50 small mt-2 flex-wrap">
+      <div><i class="bi bi-shield-check me-1"></i>Secure &amp; Private</div>
+      <div><i class="bi bi-headset me-1"></i>24/7 Support</div>
+      <div><i class="bi bi-arrow-repeat me-1"></i>Regular Updates</div>
+    </div>
+  </div>
+
+  <div class="container mt-5" id="newsletter">
+    <div class="bg-light-blue rounded p-4 text-center">
+      <h4 class="fw-bold text-dark">Stay Updated with Crypto Trends</h4>
+      <p class="text-muted mb-4">
+        Subscribe to our newsletter for market insights, security tips, and product updates.
+      </p>
+
+      <form class="row justify-content-center" id="subscribeForm">
+        <div class="col-md-6 col-sm-8">
+          <div class="input-group">
+            <input type="email" class="form-control" id="newsletterEmail" placeholder="Enter your email" required="">
+            <button class="btn btn-info text-white" type="submit">Subscribe</button>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 1055;">
+        <div id="toastSuccess" class="toast align-items-center text-white bg-success border-0" role="alert">
+            <div class="d-flex">
+                <div class="toast-body">Subscription successful!</div>
+            </div>
+            <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+        </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer py-5 bg-light text-dark">
+  <div class="container">
+    <div class="row gy-4">
+      <div class="col-md-4">
+        <h5 class="fw-bold text-info">
+          <i class="bi bi-currency-bitcoin me-1"></i> WalletWise
+        </h5>
+        <p class="text-muted">
+          Secure, user-friendly crypto wallet for managing your digital assets with confidence. Track, store, and grow your portfolio with military-grade security.
+        </p>
+        <div class="d-flex gap-3 fs-5">
+          <i class="bi bi-instagram" title="InstaGram"></i>
+          <i class="bi bi-x" title="X"></i>
+          <i class="bi bi-facebook" title="FaceBook"></i>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-2">
+        <h6 class="fw-bold">Company</h6>
+        <ul class="list-unstyled">
+          <li><a href="https://wallet-wise-roan.vercel.app/#" class="text-muted text-decoration-none">About Us</a></li>
+          <li><a href="https://wallet-wise-roan.vercel.app/#" class="text-muted text-decoration-none">Careers</a></li>
+          <li><a href="https://wallet-wise-roan.vercel.app/#" class="text-muted text-decoration-none">Press</a></li>
+          <li><a href="https://wallet-wise-roan.vercel.app/#" class="text-muted text-decoration-none">Blogs</a></li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-md-2">
+        <h6 class="fw-bold">Products</h6>
+        <ul class="list-unstyled">
+          <li><a href="https://wallet-wise-roan.vercel.app/#" class="text-muted text-decoration-none">Wallet</a></li>
+          <li><a href="https://wallet-wise-roan.vercel.app/#" class="text-muted text-decoration-none">Exchange</a></li>
+          <li><a href="https://wallet-wise-roan.vercel.app/#" class="text-muted text-decoration-none">API</a></li>
+          <li><a href="https://wallet-wise-roan.vercel.app/#" class="text-muted text-decoration-none">Developers</a></li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-md-2">
+        <h6 class="fw-bold">Support</h6>
+        <ul class="list-unstyled">
+          <li><a href="https://wallet-wise-roan.vercel.app/#" class="text-muted text-decoration-none">Help Centre</a></li>
+          <li><a href="https://wallet-wise-roan.vercel.app/#" class="text-muted text-decoration-none">Status</a></li>
+          <li><a href="https://wallet-wise-roan.vercel.app/#" class="text-muted text-decoration-none">Legal</a></li>
+          <li><a href="https://wallet-wise-roan.vercel.app/#" class="text-muted text-decoration-none">Privacy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="d-flex justify-content-between align-items-center mt-5 border-top pt-3 flex-wrap">
+      <small class="text-muted">© 2025 FinovatePay. All rights reserved. <span class="text-primary">Project By BRIGHT-CHUKWUMA</span></small>
+      <div class="d-flex gap-3 fs-5">
+        <i class="bi bi-credit-card-2-front" title="Credit Card"></i>
+        <i class="bi bi-coin" title="Coin"></i>
+        <i class="bi bi-truck" title="Truck"></i>
+        <i class="bi bi-apple" title="Apple"></i>
+        <i class="bi bi-google" title="Google"></i>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+  <link rel="stylesheet" href="./WalletWise_files/bootstrap-icons.css">
+
+<script src="./WalletWise_files/bootstrap.bundle.min.js.download"></script>
+
+
+
+  <script type="module" src="./WalletWise_files/ionicons.esm.js.download"></script>
+<script nomodule="" src="./WalletWise_files/ionicons.js.download"></script>
+<script src="./WalletWise_files/aos.js.download"></script>
+<script>
+  AOS.init();
+</script>
+
+
+<script src="./WalletWise_files/script.js.download"></script>
+
+</body></html>
